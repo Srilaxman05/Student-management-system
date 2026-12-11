@@ -23,7 +23,7 @@ jobs:
           actions-cache-folder: emsdk-cache
       - name: Compile C++ to WebAssembly
         run: |
-          emcc web/src/student.cpp -o web/student.js --bind -std=c++17 -O2 -sMODULARIZE=1 -sEXPORT_NAME=createStudentModule -sENVIRONMENT=web -sALLOW_MEMORY_GROWTH=1
+          em++ web/src/student.cpp -o web/student.js --bind -std=c++17 -O2 -sMODULARIZE=1 -sEXPORT_NAME=createStudentModule -sENVIRONMENT=web -sALLOW_MEMORY_GROWTH=1
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
